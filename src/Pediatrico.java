@@ -1,5 +1,6 @@
-import Interfaces.Administracion;
-import Interfaces.Nutricion;
+package src;
+import src.Interfaces.Administracion;
+import src.Interfaces.Nutricion;
 
 public class Pediatrico extends Paciente 
 implements Administracion, Nutricion {
@@ -32,6 +33,10 @@ implements Administracion, Nutricion {
 
     public void tipoDieta() {
         System.out.println("Dieta blanda");
+    }
+
+    public void alimentosRecomendados() {
+        System.out.println("Alimentos recomendados para el paciente");
     }
 
     @Override

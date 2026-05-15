@@ -1,5 +1,7 @@
-import Interfaces.Administracion;
-import Interfaces.ClinicaMedica;
+package src;
+
+import src.Interfaces.Administracion;
+import src.Interfaces.ClinicaMedica;
 
 public class Adulto extends Paciente
 implements Administracion, ClinicaMedica {
@@ -39,8 +41,6 @@ implements Administracion, ClinicaMedica {
     
     public void analisisSangre() {
         System.out.println("Análisis de sangre solicitado");    }
-    
-
     
     public void mostrarDatos() {
         super.mostrarDatos();

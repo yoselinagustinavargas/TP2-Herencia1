@@ -1,4 +1,6 @@
-public class Paciente {
+package src;
+
+public abstract class Paciente {
 
     private String dni;
     private String nombre;
